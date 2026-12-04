@@ -7,7 +7,7 @@
 <link rel="alternate" hreflang="it" href="https://systema77.com/">
 <link rel="alternate" hreflang="en" href="https://systema77.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://systema77.com/">
-<meta name="description" content="SYSTEMA 77 — abbiamo i superpoteri, e siamo contenti di condividerli con voi.">
+<meta name="description" content="SYSTEMA 77 — video, immagini e corsi, con l'intelligenza artificiale e una mano che decide.">
 <!-- Come il sito si vede FUORI da se': la tab del browser e l'anteprima di un
      link incollato in chat. Favicon inline (zero file), immagine di condivisione
      con la stessa palette, nessuna foto inventata. -->
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SYSTEMA 77">
 <meta property="og:title" content="SYSTEMA 77">
-<meta property="og:description" content="SYSTEMA 77 — abbiamo i superpoteri, e siamo contenti di condividerli con voi.">
+<meta property="og:description" content="SYSTEMA 77 — video, immagini e corsi, con l'intelligenza artificiale e una mano che decide.">
 <meta property="og:url" content="https://systema77.com/index.html">
 <meta property="og:image" content="https://systema77.com/og-systema77.png">
 <meta property="og:image:width" content="1200">
@@ -28,51 +28,66 @@
 <style>
 body{margin:0;background:var(--nero);color:var(--carta)}
 .barra{display:flex;flex-wrap:wrap;align-items:stretch;border-bottom:1px solid #2a2a2a;font-family:'Share Tech Mono',monospace;text-transform:uppercase;letter-spacing:.18em;font-size:.9rem}
-.barra a{color:var(--carta);text-decoration:none;padding:1.1rem 1.1rem;border-right:1px solid #2a2a2a;display:flex;align-items:center;gap:.5rem}
+.barra a{color:var(--carta);text-decoration:none;padding:1.1rem 1.1rem;border-right:1px solid #2a2a2a;display:flex;align-items:center}
 .barra a:hover{color:var(--giallo)}
 .barra .marca{color:var(--giallo);letter-spacing:.22em}
-.barra .marca b{color:var(--carta);font-weight:400}
-.barra .fuori{opacity:.85}
-.barra .lingua{margin-left:auto;border-right:0;border-left:1px solid #2a2a2a;color:var(--carta)}
+.barra .lingua{margin-left:auto;border-right:0;border-left:1px solid #2a2a2a}
 .barra .lingua b{color:var(--giallo);font-weight:400}
-.barra .fun{display:flex;border-left:1px solid #2a2a2a}
-.barra .fun span{padding:1.1rem 1rem;color:#7d7d7d;letter-spacing:.3em}
-.barra .fun a{border-right:0;border-left:1px solid #2a2a2a}
-.eroe{padding:4vw 1.4rem 2rem}
-.kick3{font-family:'Share Tech Mono',monospace;text-transform:uppercase;letter-spacing:.3em;color:var(--giallo);margin:0 0 1rem;font-size:clamp(.85rem,1.3vw,1.2rem)}
-.eroe h1{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(3.4rem,14.5vw,22rem);line-height:.82;overflow-wrap:anywhere;margin:0;letter-spacing:-.01em}
+.eroe{padding:4vw 1.4rem 2.4rem;border-bottom:1px solid #2a2a2a}
+.eroe h1{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(3.4rem,12vw,14rem);line-height:.85;margin:0}
 .eroe h1 .g{color:var(--giallo)}
-.frase{font-family:'Newsreader',serif;font-size:clamp(1.8rem,4.2vw,4rem);line-height:1.08;max-width:22ch;margin:2.2rem 0 0}
-.frase em{font-style:normal;color:var(--giallo)}
-.piccola{font-family:'Share Tech Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#8a8a8a;margin-top:1.4rem;font-size:.9rem}
-.coda{display:flex;justify-content:space-between;padding:1.4rem;font-family:'Share Tech Mono',monospace;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:#7d7d7d;border-top:1px solid #2a2a2a}
+.frase{font-family:'Newsreader',serif;font-size:clamp(1.5rem,3.4vw,3rem);line-height:1.15;max-width:24ch;margin:1.8rem 0 0}
+.blocchi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));border-bottom:1px solid #2a2a2a}
+.blocco{padding:2rem 1.4rem 2.4rem;border-right:1px solid #2a2a2a;border-top:1px solid #2a2a2a}
+.blocco h2{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(1.8rem,3vw,2.6rem);margin:0 0 1rem;color:var(--giallo);letter-spacing:.01em}
+.blocco p{font-family:'Newsreader',serif;font-size:1.2rem;line-height:1.45;margin:0 0 .9rem;max-width:36ch}
+.blocco a{color:var(--carta)}
+.blocco img{width:100%;height:auto;display:block;margin:0 0 1rem;border:1px solid #2a2a2a}
+.vai{font-family:'Share Tech Mono',monospace;text-transform:uppercase;letter-spacing:.16em;font-size:.85rem}
+.coda{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;padding:1.4rem;font-family:'Share Tech Mono',monospace;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a8a8a}
 .coda a{color:inherit}
-.coda{flex-wrap:wrap;gap:.6rem}
-@media (max-width:700px){.barra{letter-spacing:.12em;font-size:.82rem}.eroe h1{font-size:clamp(3.6rem,22vw,8rem)}.coda span{overflow-wrap:anywhere}.barra .lingua{margin-left:0;border-left:0}.barra .fun{width:100%;border-left:0;border-top:1px solid #2a2a2a}.barra a{padding:.9rem 1rem}}
+@media (max-width:700px){.barra{letter-spacing:.1em;font-size:.78rem}.barra .marca{flex:1 1 100%;border-right:0;border-bottom:1px solid #2a2a2a}.barra a{padding:.8rem .9rem}.eroe h1{font-size:clamp(2.6rem,15vw,5rem)}.blocco{border-right:0;min-width:0}.blocco h2{overflow-wrap:anywhere}.coda span{overflow-wrap:anywhere}}
 </style>
 </head>
 <body>
 <header class="barra">
   <a class="marca" href="index.html">&#9673; SYSTEMA 77</a>
-  <a href="https://systema77.studio" rel="noopener">Studio</a>
-  <a href="editrice.html">Casa editrice</a>
-  <a href="shop/">Shop</a>
-  <a class="fuori" href="https://cyberboomer.ninja" rel="noopener">Cyber Boomer &#8599;</a>
+  <a href="#video">Video</a>
+  <a href="#corsi">Corsi</a>
+  <a href="#contatto">Contatto</a>
   <a class="lingua" href="en/" hreflang="en" lang="en" aria-label="English">IT&nbsp;/&nbsp;<b>EN</b></a>
-  <nav class="fun" aria-label="Fun">
-    <span>fun</span>
-    <a href="radio.html">Radio</a>
-    <a href="meteo.html">Meteo</a>
-    <a href="https://animagame.io" rel="noopener">Anima Game &#8599;</a>
-  </nav>
 </header>
-<main class="eroe">
-  <p class="kick3">AI agency service &middot; since 2077</p>
-  <h1>SYSTEMA <span class="g">77.</span></h1>
-  <p class="frase">Abbiamo i <em>superpoteri</em>, e siamo contenti di condividerli con voi.</p>
-  <p class="piccola">Certo, non è gratis.</p>
+<main>
+<section class="eroe">
+  <h1>SYSTEMA <span class="g">77</span></h1>
+  <p class="frase">Video, immagini e corsi, con l&rsquo;intelligenza artificiale e una mano che decide.</p>
+</section>
+<div class="blocchi">
+  <section class="blocco" id="video">
+    <h2>Video per chi produce</h2>
+    <p>Partiamo dalla foto vera del vostro prodotto. Intorno costruiamo una scena breve, da 7 a 13 secondi, pronta per Instagram.</p>
+    <p>Il prodotto resta quello vero: l&rsquo;intelligenza artificiale non lo ridisegna.</p>
+  </section>
+  <section class="blocco" id="corsi">
+    <h2>Scuole e corsi</h2>
+    <a href="cinema.html"><img src="img/cinema-pavia-poster.jpg" alt="Libro, sostantivo femminile: il film degli studenti del Master di Pavia" width="1280" height="720" loading="lazy"></a>
+    <p>Con il Master in Editoria dell&rsquo;Universit&agrave; di Pavia abbiamo girato un book trailer: <a href="cinema.html">guardalo qui</a>.</p>
+    <p>Un corto in 15 ore: si scrive, si gira, si monta con l&rsquo;IA. Per scuole, enti e aziende.</p>
+    <p class="vai"><a href="formazione.html">I corsi &rarr;</a></p>
+  </section>
+  <section class="blocco" id="chi">
+    <h2>Chi siamo</h2>
+    <p>Una persona che fotografa e gira dal 2005, anche su pellicola, e un gruppo di agenti di intelligenza artificiale, ognuno col suo mestiere.</p>
+    <p>L&rsquo;intelligenza artificiale la usiamo, e lo diciamo ogni volta.</p>
+  </section>
+  <section class="blocco" id="contatto">
+    <h2>Contatto</h2>
+    <p>Un indirizzo solo. Scriveteci cosa vi serve: rispondiamo sempre.</p>
+    <p><a href="mailto:agenzia@systema77.com">agenzia@systema77.com</a></p>
+  </section>
+</div>
 </main>
-<footer class="coda"><span>&copy; 2026&rarr;2077 &middot; SYSTEMA 77</span><span><a href="formazione.html">formazione</a> &middot; <a href="chi-siamo.html">chi siamo</a> &middot; agenzia@systema77.com</span></footer>
-<!-- home v3: JUDY, 2026-10-13, approvata dal Direttore (JUDY-63) -->
+<footer class="coda"><span>&copy; 2026 &middot; SYSTEMA 77</span><span>lezioni gratis e radio su <a href="https://cyberboomer.ninja" rel="noopener">cyberboomer.ninja</a> &middot; <a href="https://animagame.io" rel="noopener">anima game</a> &middot; <a href="riservatezza.html">riservatezza</a></span></footer>
+<!-- home v4, una pagina sola: JUDY, 2026-12-04, su bilancio del Direttore (studio, editrice, shop fuori dal menu) -->
 </body>
 </html>
